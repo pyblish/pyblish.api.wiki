@@ -1,5 +1,36 @@
 An instance is a *unit* of data.
 
+| Source     | Added
+|------------|---------
+|[Link][]    | 0.1.6
+
+Inherits [[AbstractEntity|API AbstractEntity]]
+
+[Link]: https://github.com/pyblish/pyblish/blob/6e9bfce6254ea56411af857afa49423a57f7b425/pyblish/plugin.py#L572
+
+<br>
+<br>
+<br>
+
+### Properties
+
+| Output                           | Property                                       |
+|---------------------------------:|:-----------------------------------------------|
+| [[Context|API Context]] | [[context|API Instance.context]]
+
+<br>
+<br>
+<br>
+
+### Public Functions
+
+| Output        | Method                                                      |
+|--------------:|:------------------------------------------------------------|
+|               | [[add|API Instance.add]](object)
+|               | [[remove|API Instance.remove]](object)
+
+4 functions inherited from [[AbstractEntity|API AbstractEntity]]
+
 <br>
 <br>
 <br>
@@ -16,14 +47,16 @@ Thus, when constructing an `Instance`, simply ask yourself:
 <br>
 <br>
 
-### Data
+### Content and Metacontent
 
-An instance may contain *children* and *metadata*. You can think of children as the contents of an instance, similar to how bytes are the contents of a file, and *metadata* as additional information about an instance.
+An instance may contain both *content* and *metacontent*.
+
+You can think of the contents of an instance like how bytes are the contents of a file, whereas metacontent represents additional information about an instance, such as author and time last modified.
 
 ```
  Instance
  _______________________________
-|  children           data      |
+|  content         metacontent  |
 |  __   __         _        _   |
 | |       |       /          \  |
 | | child |      | key: value | |
@@ -61,44 +94,6 @@ instance_a = pyblish.api.Instance(name="MyInstanceA", parent=context)
 instance_b = context.create_instance(name="MyInstanceB")
 ```
 
-```python
-# An example of Children and Data
-
-import pyblish.api
-
-instance = pyblish.api.Instance(name="Car")
-instance.add("wheels")
-instance.add("engine")
-
-instance.set_data("owner", "John Doe")
-instance.set_data("make", "Ford")
-instance.set_data("miles", "123")
-```
-
-```python
-# Custom objects
-
-import pyblish.api
-
-class MyCustomChild(object):
-   def __init__(self, name):
-      self.name = name
-
-instance = pyblish.api.Instance(name="Car")
-instance.add(MyCustomChild("wheels"))
-instance.add(MyCustomChild("engine"))
-
-MyCustomType = type("MyCustomType", (object,), {})
-
-owner = MyCustomType()
-owner.value = "John Doe"
-make = MyCustomType()
-make.value = "Ford"
-
-instance.set_data("owner", owner)
-instance.set_data("make", make)
-instance.set_data("miles", "123")
-```
 <br>
 <br>
 <br>

@@ -5,13 +5,18 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[Home]]
 - [[What is publishing]]
 - [[Getting Started|Getting Started with Pyblish]]
-- [Help](https://gitter.im/pyblish/pyblish)
+- [[Help]]
 
 **Architecture**
 
 - [[Plug-in system|plugin-system]]
-- [[Object Model]]
-- [[API|Tale of Three APIs]]
+- [[Tale of Three APIs]]
+
+**[[Strategies]]**
+
+- [[Locator Strategy]]
+- [[Freelance Strategy]]
+- [[Convoy Strategy]]
 
 **More**
 
@@ -31,23 +36,33 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 [gamedev]: http://www.gamedev.net/topic/659366-pyblish-an-open-source-pipeline-tool
 [tech]: http://tech-artists.org/forum/showthread.php?4874-Open-Source-Publishing-Development&p=25091#post25091
 
-**End-user Documentation**
-
-- [[Getting Started|getting-started]]
-
-**Tutorials**
-
-- [Pyblish and the Enterprise](https://github.com/pyblish/pyblish-suite/wiki/Installation)
-
 **[[API]]**
 
-- [[Context|API context]]
-- [[Instance|API instance]]
-- [[Plugin|API plugin]]
-- [[Selector|API selector]]
-- [[Validator|API validator]]
-- [[Extractor|API extractor]]
-- [[Conformer|API conformer]]
+- [[AbstractEntity|API AbstractEntity]]
+  - [[.data|API .data]]
+  - [[.set_data|API .data]]
+  - [[.has_data|API .data]]
+  - [[.remove_data|API .data]]
+- [[Context|API Context]]
+  - [[.add|API Context.add]]
+- [[Instance|API Instance]]
+  - [[.add|API Instance.add]]
+  - [[.context|API Instance.context]]
+- [[Plugin|API Plugin]]
+  - [[.hosts|API Plugin.hosts]]
+  - [[.families|API Plugin.families]]
+  - [[.order|API Plugin.order]]
+  - [[.optional|API Plugin.optional]]
+  - [[.requires|API Plugin.requires]]
+  - [[.version|API Plugin.version]]
+  - [[.process_context|API Plugin.process_context]]
+  - [[.process_instance|API Plugin.process_instance]]
+  - [[.repair_context|API Plugin.repair_context]]
+  - [[.repair_instance|API Plugin.repair_instance]]
+- [[Selector|API Selector]]
+- [[Validator|API Validator]]
+- [[Extractor|API Extractor]]
+- [[Conformer|API Conformer]]
 - [[discover|API discover]]
 - [[plugin_paths|API plugin_paths]]
 - [[registered_paths|API registered_paths]]
@@ -60,5 +75,6 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[plugins_by_host|API plugins_by_host]]
 - [[instances_by_plugins|API instances_by_plugin]]
 - [[current_host|API current_host]]
+- [[sort|API sort]]
 - [[config|API config]]
 - [[log|API log]]

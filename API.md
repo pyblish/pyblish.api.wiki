@@ -4,7 +4,7 @@ This section contains a listing of available classes, functions and attributes v
 <br>
 <br>
 
-### Examples
+# Examples
 
 ```python
 >>> import pyblish.api
