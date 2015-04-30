@@ -17,8 +17,8 @@ Inherits [[AbstractEntity]]
 
 | Output        | Method                                                      |
 |--------------:|:------------------------------------------------------------|
-|               | [[add.add]]([[Instance]])
-|       Instance| [[create_instance.create_instance]](str)
+|               | [[.add|Context.add]]([[Instance]])
+|       Instance| [[.create_instance|Context.create_instance]](str)
 
 4 functions inherited from [[AbstractEntity]]
 
