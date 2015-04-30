@@ -1,41 +1,5 @@
 Language, software and platform agnostic, feature film-strength quality assurance for content.
 
-**Table of contents**
-
-- [[Home]]
-- [[What is publishing]]
-- [[Getting Started|Getting Started with Pyblish]]
-- [[Help]]
-
-**Architecture**
-
-- [[Plug-in system|plugin-system]]
-- [[Tale of Three APIs]]
-
-**[[Strategies]]**
-
-- [[Locator Strategy]]
-- [[Freelance Strategy]]
-- [[Convoy Strategy]]
-
-**More**
-
-- [Chat](https://gitter.im/pyblish/pyblish)
-- [[Contributing]]
-- [[FAQ]]
-- [[Glossary]]
-
-**Community**
-
-- [tech-artists.org][tech]
-- [gamedev.net][gamedev]
-- [python-inside-maya][python]
-
-[Usergroup]: https://groups.google.com/forum/#!forum/pyblish
-[python]: https://groups.google.com/forum/#!topic/python_inside_maya/mTnkhA7FFMs
-[gamedev]: http://www.gamedev.net/topic/659366-pyblish-an-open-source-pipeline-tool
-[tech]: http://tech-artists.org/forum/showthread.php?4874-Open-Source-Publishing-Development&p=25091#post25091
-
 **[[API]]**
 
 - [[AbstractEntity|API AbstractEntity]]
