@@ -1,4 +1,4 @@
-Abstract base-class to [[Instance|API Instance]] and [[Context|API Context]].
+Abstract base-class to [[Instance]] and [[Context]].
 
 | Source     | Added
 |------------|---------
@@ -16,8 +16,8 @@ Inherits list
 
 | Output        | Method                                                      |
 |--------------:|:------------------------------------------------------------|
-|               | [[data|API .data]](str)
-|           bool| [[has_data|API .data]](str)
-|               | [[remove_data|API .data]](str)
-|               | [[set_data|API .data]](str, str)
+|               | [[data|.data]](str)
+|           bool| [[has_data|.data]](str)
+|               | [[remove_data|.data]](str)
+|               | [[set_data|.data]](str, str)
 
