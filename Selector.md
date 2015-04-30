@@ -1,5 +1,7 @@
 A selector creates [[instances|API Instance]].
 
+> Also known as Collector
+
 [instance]: https://github.com/abstractfactory/pyblish/wiki/API-instance
 [context]: https://github.com/abstractfactory/pyblish/wiki/API-context
 
