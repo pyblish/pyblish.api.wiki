@@ -29,9 +29,9 @@ Plug-ins are snippets of code, discovered at run-time and defines the behaviour 
 
 | Output        | Method                                                      |
 |--------------:|:------------------------------------------------------------|
-|               | [[process_instance|Plugin.process_instance]]([[InstanceInstance]])
-|               | [[process_context|Plugin.process_context]]([[ContextContext]])
-|               | [[repair_instance|Plugin.repair_instance]]([[InstanceInstance]])
+|               | [[process_instance|Plugin.process_instance]]([[Instance]])
+|               | [[process_context|Plugin.process_context]]([[Context]])
+|               | [[repair_instance|Plugin.repair_instance]]([[Instance]])
 |               | [[repair_context|Plugin.repair_context]]([[Context]])
 
 <br>
