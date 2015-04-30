@@ -8,7 +8,7 @@ Supported hosts.
 
 Read about the architecture of plug-ins for a better understanding of the `hosts` attribute.
 
-- [[Plug-in System|Plugin System]]
+- [Plug-in System](https://github.com/pyblish/pyblish/wiki/Plugin-system)
 
 <br>
 <br>
