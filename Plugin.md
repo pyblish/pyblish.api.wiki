@@ -14,12 +14,12 @@ Plug-ins are snippets of code, discovered at run-time and defines the behaviour 
 
 | property                                       | type
 |:-----------------------------------------------|:-----
-| [[hosts|API Plugin.hosts]]                     | list        
-| [[families|API Plugin.families]]               | list              
-| [[version|API Plugin.version]]                 | tuple           
-| [[order|API Plugin.order]]                     | float       
-| [[optional|API Plugin.optional]]               | bool              
-| [[requires|API Plugin.requires]]               | str      
+| [[hosts|Plugin.hosts]]                         | list        
+| [[families|Plugin.families]]                   | list              
+| [[version|Plugin.version]]                     | tuple           
+| [[order|Plugin.order]]                         | float       
+| [[optional|Plugin.optional]]                   | bool              
+| [[requires|Plugin.requires]]                   | str      
 
 <br>
 <br>
