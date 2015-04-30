@@ -1,7 +1,8 @@
 Language, software and platform agnostic, feature film-strength quality assurance for content.
 
-**[[API]]**
+**Table of contents**
 
+- [[Home]]
 - [[AbstractEntity|API AbstractEntity]]
   - [[.data|API .data]]
   - [[.set_data|API .data]]
