@@ -1,4 +1,4 @@
-A validator determines whether or not an [[instance|API Instance]] is valid.
+A validator determines whether or not an [[instance|Instance]] is valid.
 
 <br>
 <br>

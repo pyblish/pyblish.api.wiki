@@ -29,17 +29,17 @@ Plug-ins are snippets of code, discovered at run-time and defines the behaviour 
 
 | Output        | Method                                                      |
 |--------------:|:------------------------------------------------------------|
-|               | [[process_instance|API Plugin.process_instance]]([[Instance|API Instance]])
-|               | [[process_context|API Plugin.process_context]]([[Context|API Context]])
-|               | [[repair_instance|API Plugin.repair_instance]]([[Instance|API Instance]])
-|               | [[repair_context|API Plugin.repair_context]]([[Context|API Context]])
+|               | [[process_instance|Plugin.process_instance]]([[InstanceInstance]])
+|               | [[process_context|Plugin.process_context]]([[ContextContext]])
+|               | [[repair_instance|Plugin.repair_instance]]([[InstanceInstance]])
+|               | [[repair_context|Plugin.repair_context]]([[Context]])
 
 <br>
 <br>
 <br>
 ### Introduction
 
-A plug-in represents an action to be performed on [[Instances|API Instance]] supported by any of it's [[families|API Plugin.families]].
+A plug-in represents an action to be performed on [[Instances|Instance]] supported by any of it's [[families|Plugin.families]].
 
 <br>
 <br>

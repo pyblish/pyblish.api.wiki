@@ -1,4 +1,4 @@
-Add [[Instances|API Instance]] to a [[Context|API Context]].
+Add [[Instances]] to a [[Context]].
 
 <br>
 <br>

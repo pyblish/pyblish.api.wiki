@@ -1,4 +1,4 @@
-Add *content* to an [[Instance|API Instance]].
+Add *content* to an [[Instance]].
 
 <br>
 <br>
@@ -6,7 +6,7 @@ Add *content* to an [[Instance|API Instance]].
 
 ### Introduction
 
-The content of an [[Instance|API Instance]] is a reflection of the content in the resulting file(s) on disk.
+The content of an [[Instance]] is a reflection of the content in the resulting file(s) on disk.
 
 An instance may contain both content and metacontent, added via `.add()` and `.set_data()` respectively. You can think of the contents of an instance as the bytes for a file, whereas metacontent represents additional information about an instance, such as author and date modified.
 

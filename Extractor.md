@@ -1,4 +1,4 @@
-An extractor writes [[instances|API Instance]] to disk.
+An extractor writes [[instances]] to disk.
 
 <br>
 <br>

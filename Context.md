@@ -5,7 +5,7 @@ Plug-ins are snippets of code, discovered at run-time and defines the behaviour 
 |------------|---------
 |[Link][]    | 0.1.6
 
-Inherits [[AbstractEntity|API AbstractEntity]]
+Inherits [[AbstractEntity]]
 
 [Link]: https://github.com/pyblish/pyblish/blob/6e9bfce6254ea56411af857afa49423a57f7b425/pyblish/plugin.py#L542
 
@@ -17,10 +17,10 @@ Inherits [[AbstractEntity|API AbstractEntity]]
 
 | Output        | Method                                                      |
 |--------------:|:------------------------------------------------------------|
-|               | [[add|API Context.add]]([[Instance|API Instance]])
-|       Instance| [[create_instance|API Context.create_instance]](str)
+|               | [[add.add]]([[Instance]])
+|       Instance| [[create_instance.create_instance]](str)
 
-4 functions inherited from [[AbstractEntity|API AbstractEntity]]
+4 functions inherited from [[AbstractEntity]]
 
 <br>
 <br>
@@ -28,7 +28,7 @@ Inherits [[AbstractEntity|API AbstractEntity]]
 
 ### Description
 
-The context encapsulates one or more [[instances|API Instance]] along with information about the current execution environment, such as the current user and time of day. Publishing is performed by iterating over the members of a context.
+The context encapsulates one or more [[instances]] along with information about the current execution environment, such as the current user and time of day. Publishing is performed by iterating over the members of a context.
 
 ```python
 # Psuedo-code

@@ -4,7 +4,7 @@ An instance is a *unit* of data.
 |------------|---------
 |[Link][]    | 0.1.6
 
-Inherits [[AbstractEntity|API AbstractEntity]]
+Inherits [[AbstractEntity]]
 
 [Link]: https://github.com/pyblish/pyblish/blob/6e9bfce6254ea56411af857afa49423a57f7b425/pyblish/plugin.py#L572
 
@@ -16,7 +16,7 @@ Inherits [[AbstractEntity|API AbstractEntity]]
 
 | Output                           | Property                                       |
 |---------------------------------:|:-----------------------------------------------|
-| [[Context|API Context]] | [[context|API Instance.context]]
+| [[Context]] | [[context|Instance.context]]
 
 <br>
 <br>
@@ -26,10 +26,10 @@ Inherits [[AbstractEntity|API AbstractEntity]]
 
 | Output        | Method                                                      |
 |--------------:|:------------------------------------------------------------|
-|               | [[add|API Instance.add]](object)
-|               | [[remove|API Instance.remove]](object)
+|               | [[add|Instance.add]](object)
+|               | [[remove|Instance.remove]](object)
 
-4 functions inherited from [[AbstractEntity|API AbstractEntity]]
+4 functions inherited from [[AbstractEntity|]]
 
 <br>
 <br>
