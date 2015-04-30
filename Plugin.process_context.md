@@ -1,4 +1,4 @@
-Override this in a plug-in to process the [[Context|API Context]]
+Override this in a plug-in to process the [[Context]]
 
 <br>
 <br>
@@ -6,7 +6,7 @@ Override this in a plug-in to process the [[Context|API Context]]
 
 ### Introduction
 
-This method may be overridden in your plug-in subclasses to process the current [[Context|API Context]]. If overridden, Pyblish will execute this method at the opportune time.
+This method may be overridden in your plug-in subclasses to process the current [[Context]]. If overridden, Pyblish will execute this method at the opportune time.
 
 <br>
 <br>
@@ -14,7 +14,7 @@ This method may be overridden in your plug-in subclasses to process the current 
 
 ### Implementation
 
-The implementation of your sub-class is dependent on the task you would like it to perform, read more about best-practices and use-cases in the [[Strategies]] section.
+The implementation of your sub-class is dependent on the task you would like it to perform, read more about best-practices and use-cases in the [Strategies](https://github.com/pyblish/pyblish/wiki/Strategies) section.
 
 **Example**
 
