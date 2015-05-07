@@ -1,13 +1,3 @@
-This section contains a listing of available classes, functions and attributes via `pyblish.api`.
+Welcome to the API documentation for Pyblish.
 
-<br>
-<br>
-<br>
-
-# Examples
-
-```python
->>> import pyblish.api
->>> pyblish.api.discover()
-[<class 'select_current_date.SelectCurrentDate'>]
-```
+Here you'll find a listing of available classes, functions and attributes accessible via the `pyblish.api` Python module.
