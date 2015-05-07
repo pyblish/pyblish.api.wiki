@@ -3,6 +3,9 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 **Table of contents**
 
 - [[Home]]
+
+**API**
+
 - [[AbstractEntity]]
   - [[.data]]
   - [[.set_data|.data]]
