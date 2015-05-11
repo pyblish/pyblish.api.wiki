@@ -28,7 +28,7 @@ Inherits [[AbstractEntity]]
 
 ### Description
 
-The context encapsulates one or more [[instances]] along with information about the current execution environment, such as the current user and time of day. Publishing is performed by iterating over the members of a context.
+The context encapsulates one or more [[Instance]]'s along with information about the current execution environment, such as the current user and time of day. Publishing is performed by iterating over the members of a context.
 
 ```python
 # Psuedo-code
