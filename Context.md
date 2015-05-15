@@ -1,4 +1,4 @@
-Context represents the world.
+The Context represents the world.
 
 | Source     | Added
 |------------|---------
