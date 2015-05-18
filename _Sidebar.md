@@ -44,6 +44,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[plugins_by_host]]
 - [[instances_by_plugins]]
 - [[current_host]]
+- [[format_filename]]
 - [[sort]]
 - [[config]]
 - [[log]]
