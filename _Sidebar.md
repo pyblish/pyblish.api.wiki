@@ -20,6 +20,8 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[Plugin]]
   - [[.hosts|Plugin.hosts]]
   - [[.families|Plugin.families]]
+  - [[.label|Plugin.label]]
+  - [[.active|Plugin.active]]
   - [[.order|Plugin.order]]
   - [[.optional|Plugin.optional]]
   - [[.requires|Plugin.requires]]
