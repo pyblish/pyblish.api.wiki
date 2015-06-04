@@ -31,7 +31,6 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[Selector]]
 - [[Validator]]
 - [[Extractor]]
-  - [[.commit|Extractor.commit]]
 - [[Conformer]]
 - [[discover]]
 - [[plugin_paths]]
