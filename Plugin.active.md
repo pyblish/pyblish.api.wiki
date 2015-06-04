@@ -1,4 +1,4 @@
-Whether or not to trigger the plug-in.
+A hint about whether or not to trigger the plug-in.
 
 <br>
 <br>
