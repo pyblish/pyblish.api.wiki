@@ -1,4 +1,4 @@
-Add [[Instances]] to a [[Context]].
+Add [[Instances|Instance]] to a [[Context]].
 
 <br>
 <br>
