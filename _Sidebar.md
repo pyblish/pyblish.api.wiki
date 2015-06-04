@@ -39,7 +39,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[environment_paths]]
 - [[register_plugin_path]]
 - [[deregister_plugin_path]]
-- [[deregister_all_plugins]]
+- [[deregister_all_paths]]
 - [[register_test]]
 - [[deregister_test]]
 - [[registered_test]]
