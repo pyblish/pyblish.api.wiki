@@ -16,6 +16,8 @@ Plug-ins are snippets of code, discovered at run-time and defines the behaviour 
 |:-----------------------------------------------|:-----
 | [[hosts|Plugin.hosts]]                         | list        
 | [[families|Plugin.families]]                   | list              
+| [[label|Plugin.label]]                         | str             
+| [[active|Plugin.active]]                       | bool
 | [[version|Plugin.version]]                     | tuple           
 | [[order|Plugin.order]]                         | float       
 | [[optional|Plugin.optional]]                   | bool              
@@ -29,14 +31,13 @@ Plug-ins are snippets of code, discovered at run-time and defines the behaviour 
 
 | Output        | Method                                                      |
 |--------------:|:------------------------------------------------------------|
-|               | [[process_instance|Plugin.process_instance]]([[Instance]])
-|               | [[process_context|Plugin.process_context]]([[Context]])
-|               | [[repair_instance|Plugin.repair_instance]]([[Instance]])
-|               | [[repair_context|Plugin.repair_context]]([[Context]])
+|               | [[process|Plugin.process]]([[Instance]])
+|               | [[repair|Plugin.repair]]([[Instance]])
 
 <br>
 <br>
 <br>
+
 ### Introduction
 
 A plug-in represents an action to be performed on [[Instances|Instance]] supported by any of it's [[families|Plugin.families]].
