@@ -27,7 +27,6 @@ Language, software and platform agnostic, feature film-strength quality assuranc
   - [[.requires|Plugin.requires]]
   - [[.version|Plugin.version]]
   - [[.process|Plugin.process]]
-  - [[.repair|Plugin.repair]]
 - [[Selector]]
 - [[Validator]]
 - [[Extractor]]
