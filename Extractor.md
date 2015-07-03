@@ -1,4 +1,4 @@
-An extractor writes [[instances]] to disk.
+An extractor writes [[instances|Instance]] to disk.
 
 <br>
 <br>
