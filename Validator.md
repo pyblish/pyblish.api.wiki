@@ -34,6 +34,6 @@ class MyValidator(pyblish.Validator):
     families = ["myFamily"]
     hosts = ["nuke"]
 
-    def process_instance(self, instance):
+    def process(self, instance):
         self.log.info('something')
 ```
