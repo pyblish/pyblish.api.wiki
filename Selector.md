@@ -1,9 +1,6 @@
 A selector creates [[instances|Instance]].
 
-> Also known as Collector
-
-[instance]: https://github.com/abstractfactory/pyblish/wiki/API-instance
-[context]: https://github.com/abstractfactory/pyblish/wiki/API-context
+> Also known as [[Collector|Selector]]
 
 <br>
 <br>
@@ -22,7 +19,7 @@ class MySelector(pyblish.Selector):
     families = ["myFamily"]
     hosts = ["maya"]
 
-    def process_context(self, context):
+    def process(self, context):
         instance = context.create_instance(name='MyInstance')
         instance.set_data('family', value='myFamily')
 ```
