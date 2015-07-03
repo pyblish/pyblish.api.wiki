@@ -17,6 +17,6 @@ class MyExtractor(pyblish.Extractor):
     families = ["myFamily"]
     hosts = ["python"]
 
-    def process_instance(self, instance):
+    def process(self, instance):
         ...
 ```
