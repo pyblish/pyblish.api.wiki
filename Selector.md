@@ -1,4 +1,4 @@
-A selector creates [[instances|API Instance]].
+A selector creates [[instances|Instance]].
 
 > Also known as Collector
 
