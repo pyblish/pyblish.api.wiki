@@ -1,6 +1,6 @@
 A collector creates [[instances|Instance]].
 
-> Also known as [[Selector]]
+> Also known as [[Selector|Collector]]
 
 <br>
 <br>
