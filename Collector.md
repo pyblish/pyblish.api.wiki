@@ -1,6 +1,6 @@
-A selector creates [[instances|Instance]].
+A collector creates [[instances|Instance]].
 
-> Also known as [[Collector|Selector]]
+> Also known as [[Selector]]
 
 <br>
 <br>
@@ -13,7 +13,7 @@ import pyblish.api as pyblish
 
 
 @pyblish.log
-class MySelector(pyblish.Selector):
+class MyCollector(pyblish.Collector):
     """Documentation goes here"""
 
     families = ["myFamily"]
