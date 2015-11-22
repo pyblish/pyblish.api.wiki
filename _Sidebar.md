@@ -6,7 +6,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 
 **Data**
 
-- [[results]]
+- [[result]]
 
 **API**
 
