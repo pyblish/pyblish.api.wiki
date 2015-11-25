@@ -21,5 +21,5 @@ class MyCollector(pyblish.Collector):
 
     def process(self, context):
         instance = context.create_instance(name='MyInstance')
-        instance.set_data('family', value='myFamily')
+        instance.data['family'] = 'myFamily'
 ```
