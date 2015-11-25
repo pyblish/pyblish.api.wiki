@@ -26,7 +26,7 @@ Inherits [[AbstractEntity]]
 
 | Output        | Method                                                      |
 |--------------:|:------------------------------------------------------------|
-|               | [[add|Instance.add]](object)
+|               | [[append|Instance.append]](object)
 |               | [[remove|Instance.remove]](object)
 
 4 functions inherited from [[AbstractEntity|]]
@@ -65,7 +65,7 @@ You can think of the contents of an instance like how bytes are the contents of 
 | |__   __|       \_        _/  |
 |______________________________ |
 
-  .add(child)    .set_data(key, value)
+  .add(child)    .data[key] = value
 ```
 
 <br>
@@ -78,9 +78,9 @@ You can think of the contents of an instance like how bytes are the contents of 
 import pyblish.api
 
 instance = pyblish.api.Instance(name="MyInstance")
-instance.set_data(key="name", value="My instance.")
-instance.add("NodeName1")
-instance.add(custom_object)
+instance.data["name"] = "My instance."
+instance.append("NodeName1")
+instance.append(custom_object)
 ```
 
 ```python
