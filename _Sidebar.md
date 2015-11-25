@@ -12,9 +12,6 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 
 - [[AbstractEntity]]
   - [[.data]]
-  - [[.set_data|.data]]
-  - [[.has_data|.data]]
-  - [[.remove_data|.data]]
 - [[Context]]
   - [[.append|Context.append]]
   - [[.create_instance|Context.create_instance]]
