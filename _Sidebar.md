@@ -16,7 +16,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
   - [[.has_data|.data]]
   - [[.remove_data|.data]]
 - [[Context]]
-  - [[.add|Context.add]]
+  - [[.append|Context.append]]
   - [[.create_instance|Context.create_instance]]
 - [[Instance]]
   - [[.append|Instance.append]]
