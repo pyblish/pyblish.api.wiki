@@ -19,7 +19,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
   - [[.add|Context.add]]
   - [[.create_instance|Context.create_instance]]
 - [[Instance]]
-  - [[.add|Instance.add]]
+  - [[.append|Instance.append]]
   - [[.context|Instance.context]]
 - [[Plugin]]
   - [[.hosts|Plugin.hosts]]
