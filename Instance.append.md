@@ -1,4 +1,4 @@
-Add *content* to an [[Instance]].
+Append *content* to an [[Instance]].
 
 <br>
 <br>
@@ -8,7 +8,7 @@ Add *content* to an [[Instance]].
 
 The content of an [[Instance]] is a reflection of the content in the resulting file(s) on disk.
 
-An instance may contain both content and metacontent, added via `.add()` and `.set_data()` respectively. You can think of the contents of an instance as the bytes for a file, whereas metacontent represents additional information about an instance, such as author and date modified.
+An instance may contain both content and metacontent, added via `.append()` and `.data[]` respectively. You can think of the contents of an instance as the bytes for a file, whereas metacontent represents additional information about an instance, such as author and date modified.
 
 When used within a host, the content typically refers to the part of a workspace that is to be published, such as a the physical nodes making up a character model or rig.
 
@@ -22,6 +22,6 @@ When used within a host, the content typically refers to the part of a workspace
 import pyblish.api
 
 instance = pyblish.api.Instance(name="Car")
-instance.add("wheels")
-instance.add("engine")
+instance.append("wheels")
+instance.append("engine")
 ```
