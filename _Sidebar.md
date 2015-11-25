@@ -26,6 +26,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
   - [[.order|Plugin.order]]
   - [[.optional|Plugin.optional]]
   - [[.requires|Plugin.requires]]
+  - [[.actions|Plugin.actions]]
   - [[.version|Plugin.version]]
   - [[.process|Plugin.process]]
 - [[Collector]]
