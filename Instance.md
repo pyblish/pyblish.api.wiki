@@ -65,7 +65,7 @@ You can think of the contents of an instance like how bytes are the contents of 
 | |__   __|       \_        _/  |
 |______________________________ |
 
-  .add(child)    .data[key] = value
+  .append(child)    .data[key] = value
 ```
 
 <br>
