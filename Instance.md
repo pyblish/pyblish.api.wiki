@@ -133,38 +133,3 @@ In Pyblish, this concept is very much the same.
 In fact, you can think of an `Instance` as the *inverse* of a file. When loading a file into an application, what you end up with is the *instance* of that file. No matter how many times you load the file, each *instance* will refer to the same file on disk.
 
 * [Hard link](http://en.wikipedia.org/wiki/Hard_link)
-
-<br>
-<br>
-<br>
-
-### Workflow
-
-An `Instance` represents a set of *unique* data that may be represented in multiple ways.
-
-> The following are guidelines for how to make the most out of Pyblish and how to best align with surrounding tools and graphical user interfaces, but are at no point mandatory. Instances and their outputs are ultimately left at your discretion.
-
-When working with instances, it can sometimes be difficult to decide whether to create one instance per extraction or allow for multiple extractions for any given instance.
-
-For example, consider representing a set of geometry within your application. On disk, this geometry may be serialised into `obj`, `stl` or `abc` but they all represent the same geometry, the same *`Instance`*. On the other hand, consider representing a series of animated characters. Each character is animated differently and thus unique, being excellent candidates for an individual `Instance`.
-
-#### Multiple representations
-
-When would you be interested in more than a single representation of data? Typically, this depends on how you would like to use this data. For example, in case of publishing a set of geometry for use further down your pipeline, it may be useful to also include a pixel representation, such as a thumbnail or turntable such that an artist may look at the serialised geometry without needing to launch a dedicated software.
-
-In advanced scenarios, models may be represented as multiple formats, some software-bound and some not. To the author, the additional outputs formats go unnoticed, but to the TD they may come in handy in surrounding tools.
-
-**Examples of various representations**
-
-| Type      | Format            | Description   | Example use
-|-----------|-------------------|---------------|--------
-|*Animation*| **abc, obj**      | Point-cache   | Final animation or low-resolution proxy
-|           | **obj**           | Single frame  | Preview as thumbnail in graphical asset loaders
-|           | **mov, gif**      | Turntable     | Human friendly preview and review
-|           | **png**           | Thumbnail     | For web browsers and thumbnails
-|           | **json, yaml**    | Metadata      | For pipeline consumption
-|*Rig*      | **ma**            | Maya          | Native format
-|           | **mov**           | Turntable     | 
-|*Model*    | **ma**            | Maya          | Native format
-|           | **obj, lwo, 3ds** | Geometry      | Software support coverage
-|           | **abc**           | Geometry      | Additional metadata
