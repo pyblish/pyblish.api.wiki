@@ -32,7 +32,6 @@ Plug-ins are snippets of code, discovered at run-time and defines the behaviour 
 | Output        | Method                                                      |
 |--------------:|:------------------------------------------------------------|
 |               | [[process|Plugin.process]]([[Instance]])
-|               | [[repair|Plugin.repair]]([[Instance]])
 
 <br>
 <br>
