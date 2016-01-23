@@ -73,9 +73,9 @@ instanceB = pyblish.Instance(name="MyInstanceA", parent=context)
 
 import pyblish.api as pyblish
 context = pyblish.Context()
-data = context.data()
-context.set_data(key="hostname", value="localhost")
-assert context.has_data("hostname") is True
-context.remove_data("hostname")
-assert context.has_data("hostname") is False
+data = context.data
+context.data["hostname"] = "localhost"
+assert "hostname" in context.data is True
+context.pop("hostname")
+assert "hostname" in context.data is False
 ```
