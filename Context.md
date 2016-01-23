@@ -16,7 +16,7 @@ Inherits [[AbstractEntity]]
 
 | Output        | Method                                                      |
 |--------------:|:------------------------------------------------------------|
-|       Instance| [[.create_instance|Context.create_instance]](str)
+|       Instance| [[.create_instance|Context.create_instance]](str, **kwargs)
 
 4 functions inherited from [[AbstractEntity]]
 
