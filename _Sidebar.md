@@ -7,6 +7,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 **Data**
 
 - [[result]]
+- [[Events]]
 
 **API**
 
@@ -29,6 +30,8 @@ Language, software and platform agnostic, feature film-strength quality assuranc
   - [[.actions|Plugin.actions]]
   - [[.version|Plugin.version]]
   - [[.process|Plugin.process]]
+- [[ContextPlugin]]
+- [[InstancePlugin]]
 - [[Collector]]
 - [[Validator]]
 - [[Extractor]]
