@@ -24,4 +24,6 @@ import pyblish.api
 instance = pyblish.api.Instance(name="Car")
 instance.append("wheels")
 instance.append("engine")
+instance[:] = ["wheels", "engine"]
+instance[0] = "feet"
 ```
