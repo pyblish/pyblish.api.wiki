@@ -1,3 +1,1 @@
-A integrator integrates instances with a pipeline.
-
-> Also known as [[Conformer|Integrator]]
+This page has moved to https://pyblish.gitbooks.io/api/content/pages/Integrator.md

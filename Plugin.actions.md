@@ -1,1 +1,1 @@
-See [release notes](http://forums.pyblish.com/t/pyblish-1-2-released/164).
+This page has moved to https://pyblish.gitbooks.io/api/content/pages/Plugin.actions.md

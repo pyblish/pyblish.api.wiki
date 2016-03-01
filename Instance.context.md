@@ -1,11 +1,1 @@
-Reference to parent [[Context]]
-
-<br>
-<br>
-<br>
-
-### Examples
-
-```python
-instance.context.data("user")
-```
+This page has moved to https://pyblish.gitbooks.io/api/content/pages/Instance.context.md
