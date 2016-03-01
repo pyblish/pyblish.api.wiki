@@ -1,1 +1,1 @@
-This page has moved to https://pyblish.gitbooks.io/api/content/pages/Plugin.process_context.md
+This page has moved to https://pyblish.gitbooks.io/api/content/pages/Plugin.process_context.html

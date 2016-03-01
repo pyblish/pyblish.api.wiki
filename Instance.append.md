@@ -1,1 +1,1 @@
-This page has moved to https://pyblish.gitbooks.io/api/content/pages/Instance.append.md
+This page has moved to https://pyblish.gitbooks.io/api/content/pages/Instance.append.html

@@ -1,1 +1,1 @@
-This page has moved to https://pyblish.gitbooks.io/api/content/pages/Plugin.process_instance.md
+This page has moved to https://pyblish.gitbooks.io/api/content/pages/Plugin.process_instance.html

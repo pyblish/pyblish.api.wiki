@@ -1,1 +1,1 @@
-This page has moved to https://pyblish.gitbooks.io/api/content/pages/Events.md
+This page has moved to https://pyblish.gitbooks.io/api/content/pages/Events.html

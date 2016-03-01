@@ -1,1 +1,1 @@
-This page has moved to https://pyblish.gitbooks.io/api/content/pages/Context.append.md
+This page has moved to https://pyblish.gitbooks.io/api/content/pages/Context.append.html

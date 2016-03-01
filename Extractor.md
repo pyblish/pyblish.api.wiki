@@ -1,1 +1,1 @@
-This page has moved to https://pyblish.gitbooks.io/api/content/pages/Extractor.md
+This page has moved to https://pyblish.gitbooks.io/api/content/v/1.2/pages/Extractor.html

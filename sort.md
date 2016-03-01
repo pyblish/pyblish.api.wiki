@@ -1,1 +1,1 @@
-This page has moved to https://pyblish.gitbooks.io/api/content/pages/sort.md
+This page has moved to https://pyblish.gitbooks.io/api/content/pages/sort.html

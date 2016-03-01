@@ -1,1 +1,1 @@
-This page has moved to https://pyblish.gitbooks.io/api/content/pages/Validator.md
+This page has moved to https://pyblish.gitbooks.io/api/content/v/1.2/pages/Validator.html

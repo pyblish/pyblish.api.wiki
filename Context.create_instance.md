@@ -1,1 +1,1 @@
-This page has moved to https://pyblish.gitbooks.io/api/content/pages/Context.create_instance.md
+This page has moved to https://pyblish.gitbooks.io/api/content/pages/Context.create_instance.html
