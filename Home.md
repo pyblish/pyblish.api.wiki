@@ -1,1 +1,1 @@
-This page has moved to https://pyblish.gitbooks.io/api/content/
+This page has moved to https://api.pyblish.com
